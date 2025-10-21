@@ -1,0 +1,7 @@
+# Vercel ignore file
+*.md
+!README.md
+!DEPLOYMENT.md
+.env.example
+test-ai.js
+
