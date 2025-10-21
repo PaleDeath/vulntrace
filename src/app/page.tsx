@@ -58,12 +58,12 @@ export default function HomePage() {
 
           {/* Feature 2 */}
           <div className="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow">
-            <div className="text-4xl mb-4">🤖</div>
+            <div className="text-4xl mb-4">🔒</div>
             <h3 className="text-xl font-bold text-gray-900 mb-3">
-              AI-Powered Remediation
+              Detailed Remediation
             </h3>
             <p className="text-gray-600">
-              Get intelligent remediation suggestions powered by Google's Gemini AI. Fix vulnerabilities faster with expert guidance.
+              Document comprehensive remediation steps for each vulnerability. Track fixes and best practices in one place.
             </p>
           </div>
 
@@ -108,7 +108,7 @@ export default function HomePage() {
           <span>•</span>
           <span className="font-semibold">NextAuth.js</span>
           <span>•</span>
-          <span className="font-semibold">Gemini AI</span>
+          <span className="font-semibold">TypeScript</span>
           <span>•</span>
           <span className="font-semibold">Tailwind CSS</span>
         </div>

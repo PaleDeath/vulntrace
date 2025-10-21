@@ -1,7 +1,7 @@
 {
   "name": "vulntrace",
   "version": "1.0.0",
-  "description": "Vulnerability tracking and management platform with AI-powered remediation",
+  "description": "Vulnerability tracking and management platform for cybersecurity professionals",
   "author": "Taseen Iqbal",
   "private": true,
   "scripts": {

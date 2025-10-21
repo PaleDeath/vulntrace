@@ -22,7 +22,6 @@ VulnTrace is a modern, full-stack vulnerability tracking and management platform
 | Database | MongoDB (Mongoose) | Document-oriented data storage |
 | Authentication | NextAuth.js (JWT) | Secure login & session handling |
 | UI/UX | Tailwind CSS + Radix UI | Responsive and accessible design |
-| AI Integration | Gemini API (@google/generative-ai) | Generate remediation suggestions |
 | Validation | Zod | Runtime input validation |
 | Deployment | Vercel | Automatic CI/CD & hosting |
 
